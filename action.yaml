@@ -725,7 +725,7 @@ runs:
       if: steps.validate.outputs.validate-only != 'true'
       continue-on-error: true
       # yamllint disable-line rule:line-length
-      uses: anchore/scan-action/download-grype@27805bf3b4e84b4a5c980df22ed233c00390a439  # v7.4.2
+      uses: anchore/scan-action/download-grype@11983a512817154c80a9db660c1a184be7513ed6  # v7.4.3
       with:
         grype-version: ${{ inputs.grype-version }}
         # Caching is owned below, in every mode. Upstream keys the
@@ -752,7 +752,7 @@ runs:
         && steps.grype-1.outcome == 'failure'
       continue-on-error: true
       # yamllint disable-line rule:line-length
-      uses: anchore/scan-action/download-grype@27805bf3b4e84b4a5c980df22ed233c00390a439  # v7.4.2
+      uses: anchore/scan-action/download-grype@11983a512817154c80a9db660c1a184be7513ed6  # v7.4.3
       with:
         grype-version: ${{ inputs.grype-version }}
         cache-db: "false"
@@ -772,7 +772,7 @@ runs:
         steps.validate.outputs.validate-only != 'true'
         && steps.grype-2.outcome == 'failure'
       # yamllint disable-line rule:line-length
-      uses: anchore/scan-action/download-grype@27805bf3b4e84b4a5c980df22ed233c00390a439  # v7.4.2
+      uses: anchore/scan-action/download-grype@11983a512817154c80a9db660c1a184be7513ed6  # v7.4.3
       with:
         grype-version: ${{ inputs.grype-version }}
         cache-db: "false"
